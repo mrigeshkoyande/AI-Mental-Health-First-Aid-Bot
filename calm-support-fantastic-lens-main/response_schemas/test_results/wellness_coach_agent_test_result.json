@@ -1,0 +1,30 @@
+{
+  "agent_name": "Wellness Coach Agent",
+  "agent_id": "698582d9a051b79c1135a08e",
+  "test_message": "I'd like to do my daily wellness check-in.",
+  "expected_purpose": "Mental wellness coach that identifies stress levels and provides coping strategies",
+  "timestamp": "2026-02-06T05:59:11.766773",
+  "is_valid_json": true,
+  "validation_errors": [
+    "Missing 'status' field",
+    "Missing 'result' field",
+    "Missing 'metadata' field (optional but recommended)"
+  ],
+  "actual_response": {
+    "empathetic_response": "It's great to hear that you're prioritizing your well-being. Checking in with yourself is such a valuable practice for maintaining balance and understanding your needs.",
+    "stress_level": "low",
+    "coping_actions": [
+      {
+        "title": "Reflect on Today's Wins",
+        "description": "Take a moment to think about something that went well today, no matter how small. Write it down or just hold it in your mind, celebrating your progress.",
+        "icon": "journal"
+      },
+      {
+        "title": "Spend Time in Nature",
+        "description": "If possible, step outside for a few minutes. Breathe in the fresh air and pay attention to the natural surroundings. It's a great way to refresh your mind.",
+        "icon": "walk"
+      }
+    ]
+  },
+  "raw_response": "{\n  \"empathetic_response\": \"It's great to hear that you're prioritizing your well-being. Checking in with yourself is such a valuable practice for maintaining balance and understanding your needs.\",\n  \"stress_level\": \"low\",\n  \"coping_actions\": [\n    {\n      \"title\": \"Reflect on Today's Wins\",\n      \"description\": \"Take a moment to think about something that went well today, no matter how small. Write it down or just hold it in your mind, celebrating your progress.\",\n      \"icon\": \"journal\"\n    },\n    {\n      \"title\": \"Spend Time in Nature\",\n      \"description\": \"If possible, step outside for a few minutes. Breathe in the fresh air and pay attention to the natural surroundings. It's a great way to refresh your mind.\",\n      \"icon\": \"walk\"\n    }\n  ]\n}"
+}
