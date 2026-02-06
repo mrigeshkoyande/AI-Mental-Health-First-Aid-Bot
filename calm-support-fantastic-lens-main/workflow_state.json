@@ -1,0 +1,46 @@
+{
+  "workflow_name": "Mental Wellness Coaching Workflow",
+  "created_at": "2026-02-06T00:00:00Z",
+  "agents": [
+    {
+      "node_id": "wellness_coach_agent",
+      "agent_id": "698582d9a051b79c1135a08e",
+      "agent_name": "Wellness Coach Agent",
+      "agent_type": "single",
+      "status": "active"
+    }
+  ],
+  "workflow_structure": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Message",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "wellness_coach_agent",
+        "type": "Agent",
+        "label": "Wellness Coach Agent",
+        "nodeCategory": "agent",
+        "agent_id": "698582d9a051b79c1135a08e"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Wellness Response",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "wellness_coach_agent"
+      },
+      {
+        "source": "wellness_coach_agent",
+        "target": "output_node"
+      }
+    ]
+  }
+}
