@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Message",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "wellness_coach_agent",
+      "type": "Agent",
+      "label": "Wellness Coach Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Wellness Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "wellness_coach_agent"
+    },
+    {
+      "source": "wellness_coach_agent",
+      "target": "output_node"
+    }
+  ]
+}
